@@ -26,7 +26,7 @@ Ultimately Atom it couldn't compete with cloud development environments and more
 2. Clone the repo into your atom packages folder
    ```sh
    cd ~/.atom/packages
-   git clone https://github.com/DarioArzaba/AtomPaquetePalabras
+   git clone https://github.com/DarioArzaba/Atom-IDE-Custom-Package
    cd AtomPaquetePalabras
    ```
 3. Install NPM packages
